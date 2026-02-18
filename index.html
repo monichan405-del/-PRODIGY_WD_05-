@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="dashboard">
+
+  <div class="glass header">
+    <h1>Weather Dashboard</h1>
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Search city...">
+      <button onclick="searchWeather()">Search</button>
+      <button onclick="getLocationWeather()">📍</button>
+    </div>
+  </div>
+
+  <div class="glass current">
+    <div>
+      <h2 id="cityName"></h2>
+      <h1 id="temperature"></h1>
+      <p id="description"></p>
+    </div>
+    <img id="weatherIcon">
+  </div>
+
+  <div class="glass info-grid">
+    <div>Humidity: <span id="humidity"></span>%</div>
+    <div>Pressure: <span id="pressure"></span> hPa</div>
+    <div>Wind: <span id="wind"></span> m/s</div>
+    <div>Visibility: <span id="visibility"></span></div>
+    <div>Sunrise: <span id="sunrise"></span></div>
+    <div>Sunset: <span id="sunset"></span></div>
+  </div>
+
+  <div class="glass aqi-box">
+    <h3>Air Quality Index</h3>
+    <h2 id="aqiValue"></h2>
+  </div>
+
+  <div class="glass chart-box">
+    <h3>Temperature Trend</h3>
+    <canvas id="tempChart"></canvas>
+  </div>
+
+  <div class="glass forecast-container" id="forecastContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
